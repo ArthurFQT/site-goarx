@@ -1,0 +1,11 @@
+{
+  "name": "site-goarx",
+  "version": "1.0.0",
+  "description": "Site em Construção | Goarx — Software Sob Medida",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
