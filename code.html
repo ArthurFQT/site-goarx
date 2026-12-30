@@ -8,26 +8,22 @@
   <style data-stitch-css-vh="825df28ecef35840===
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
-      height: 100vh;
-      width: 100vw;
+      min-height: 100vh;
       background: #0B0B0C;
       color: #FFFFFF;
       font-family: 'Commissioner', sans-serif;
       -webkit-font-smoothing: antialiased;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      overflow-x: hidden;
+      overflow-y: auto; /* Permite rolagem se o conteúdo transbordar */
     }
     .page {
       position: relative;
       width: 100%;
-      height: 100vh;
+      min-height: 100vh;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       padding: 20px 48px;
-      overflow: hidden;
     }
     .grid-bg {
       position: fixed;
@@ -360,26 +356,22 @@
   ">
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
-      height: 100vh;
-      width: 100vw;
+      min-height: 100vh;
       background: #0B0B0C;
       color: #FFFFFF;
       font-family: 'Commissioner', sans-serif;
       -webkit-font-smoothing: antialiased;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      overflow-x: hidden;
+      overflow-y: auto; /* Permite rolagem se o conteúdo transbordar */
     }
     .page {
       position: relative;
       width: 100%;
-      height: 100vh;
+      min-height: 100vh;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       padding: 20px 48px;
-      overflow: hidden;
     }
     .grid-bg {
       position: fixed;
