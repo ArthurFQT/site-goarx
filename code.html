@@ -1,0 +1,804 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site em Construção | Goarx — Software Sob Medida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Red+Hat+Display:wght@700;800;900&amp;family=Reddit+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <style data-stitch-css-vh="825df28ecef35840===
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100vh;
+      width: 100vw;
+      background: #0B0B0C;
+      color: #FFFFFF;
+      font-family: 'Commissioner', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .page {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px 48px;
+      overflow: hidden;
+    }
+    .grid-bg {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 54px 54px;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .giant-symbol {
+      position: fixed;
+      right: -180px;
+      bottom: -140px;
+      width: 760px;
+      height: 680px;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.75;
+    }
+    .container {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+    }
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid #2A2A2E;
+      object-fit: cover;
+      background: #161618;
+    }
+    .brand-name {
+      font-family: &#39;Red Hat Display&#39;, sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #FFFFFF;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: #161618;
+      border: 1px solid #2A2A2E;
+      font-family: &#39;Reddit Mono&#39;, monospace;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: #B4B4BA;
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    /* Main Split */
+    .main {
+      padding: 48px 0;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .kicker {
+      display: inline-block;
+      font-family: &#39;Reddit Mono&#39;, monospace;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #8E8E96;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: &#39;Red Hat Display&#39;, sans-serif;
+      font-weight: 900;
+      font-size: clamp(44px, 5vw, 72px);
+      line-height: 1.02;
+      letter-spacing: -0.035em;
+      color: #8E8E96;
+      margin-bottom: 24px;
+    }
+    h1 strong {
+      color: #FFFFFF;
+      font-weight: 900;
+    }
+    .lead {
+      font-size: 20px;
+      line-height: 1.55;
+      color: #B4B4BA;
+      max-width: 580px;
+      margin-bottom: 40px;
+    }
+
+    /* Contact Section */
+    .contact-block {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .contact-label {
+      font-family: &#39;Reddit Mono&#39;, monospace;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #8E8E96;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.25fr;
+      gap: 14px;
+    }
+    .contact-card {
+      background: #161618;
+      border: 1px solid #2A2A2E;
+      border-radius: 16px;
+      padding: 20px;
+      text-decoration: none;
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+    }
+    .contact-card:hover {
+      border-color: #FFFFFF;
+      background: #1C1C20;
+      transform: translateY(-2px);
+    }
+    .contact-card.primary {
+      background: #FFFFFF;
+      color: #0B0B0C;
+      border-color: #FFFFFF;
+    }
+    .contact-card.primary:hover {
+      background: #E4E4E7;
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .card-channel {
+      font-family: &#39;Reddit Mono&#39;, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #8E8E96;
+    }
+    .contact-card.primary .card-channel {
+      color: #52525B;
+    }
+    .card-arrow {
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .card-value {
+      font-family: &#39;Red Hat Display&#39;, sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+
+    /* Right Status Window */
+    .status-window {
+      background: #161618;
+      border: 1.5px solid #2A2A2E;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 32px 72px rgba(0, 0, 0, 0.65);
+    }
+    .win-bar {
+      height: 48px;
+      padding: 0 20px;
+      background: #1B1B1E;
+      border-bottom: 1px solid #2A2A2E;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .win-dots {
+      display: flex;
+      gap: 8px;
+    }
+    .win-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #3A3A40;
+    }
+    .win-url {
+      font-family: &#39;Reddit Mono&#39;, monospace;
+      font-size: 13px;
+      color: #8E8E96;
+    }
+    .win-body {
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .progress-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+    .progress-title {
+      font-family: &#39;Red Hat Display&#39;, sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      color: #FFFFFF;
+    }
+    .progress-pct {
+      font-family: &#39;Reddit Mono&#39;, monospace;
+      font-size: 15px;
+      font-weight: 600;
+      color: #B4B4BA;
+    }
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      background: #0B0B0C;
+      border: 1px solid #2A2A2E;
+      overflow: hidden;
+    }
+    .progress-fill {
+      width: 78%;
+      height: 100%;
+      background: linear-gradient(90deg, #52525B 0%, #FFFFFF 100%);
+      border-radius: 999px;
+    }
+    .checklist {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .check-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: #0B0B0C;
+      border: 1px solid #2A2A2E;
+      font-size: 15px;
+    }
+    .check-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #FFFFFF;
+      font-weight: 500;
+    }
+    .check-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: #FFFFFF;
+      color: #0B0B0C;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: &#39;Reddit Mono&#39;, monospace;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .check-icon.pending {
+      background: #161618;
+      color: #8E8E96;
+      border: 1px solid #3A3A40;
+    }
+    .check-state {
+      font-family: &#39;Reddit Mono&#39;, monospace;
+      font-size: 12px;
+      color: #8E8E96;
+    }
+
+    /* Footer */
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 24px;
+      border-top: 1px solid #2A2A2E;
+      font-family: &#39;Reddit Mono&#39;, monospace;
+      font-size: 13px;
+      color: #8E8E96;
+    }
+
+    @media (max-width: 980px) {
+      .page { padding: 28px 24px; }
+      .main { grid-template-columns: 1fr; gap: 40px; padding: 32px 0; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer { flex-direction: column; align-items: flex-start; gap: 10px; }
+    }
+  ">
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100vh;
+      width: 100vw;
+      background: #0B0B0C;
+      color: #FFFFFF;
+      font-family: 'Commissioner', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .page {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px 48px;
+      overflow: hidden;
+    }
+    .grid-bg {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 54px 54px;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .giant-symbol {
+      position: fixed;
+      right: -180px;
+      bottom: -140px;
+      width: 760px;
+      height: 680px;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.75;
+    }
+    .container {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+    }
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid #2A2A2E;
+      object-fit: cover;
+      background: #161618;
+    }
+    .brand-name {
+      font-family: 'Red Hat Display', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #FFFFFF;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: #161618;
+      border: 1px solid #2A2A2E;
+      font-family: 'Reddit Mono', monospace;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: #B4B4BA;
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    /* Main Split */
+    .main {
+      padding: 20px 0;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .kicker {
+      display: inline-block;
+      font-family: 'Reddit Mono', monospace;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #8E8E96;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: 'Red Hat Display', sans-serif;
+      font-weight: 900;
+      font-size: clamp(36px, 4.2vw, 56px);
+      line-height: 1.05;
+      letter-spacing: -0.035em;
+      color: #8E8E96;
+      margin-bottom: 16px;
+    }
+    h1 strong {
+      color: #FFFFFF;
+      font-weight: 900;
+    }
+    .lead {
+      font-size: 17px;
+      line-height: 1.45;
+      color: #B4B4BA;
+      max-width: 580px;
+      margin-bottom: 24px;
+    }
+
+    /* Contact Section */
+    .contact-block {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .contact-label {
+      font-family: 'Reddit Mono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #8E8E96;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.25fr;
+      gap: 12px;
+    }
+    .contact-card {
+      background: #161618;
+      border: 1px solid #2A2A2E;
+      border-radius: 14px;
+      padding: 14px 16px;
+      text-decoration: none;
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+    }
+    .contact-card:hover {
+      border-color: #FFFFFF;
+      background: #1C1C20;
+      transform: translateY(-2px);
+    }
+    .contact-card.primary {
+      background: #FFFFFF;
+      color: #0B0B0C;
+      border-color: #FFFFFF;
+    }
+    .contact-card.primary:hover {
+      background: #E4E4E7;
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .card-channel {
+      font-family: 'Reddit Mono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #8E8E96;
+    }
+    .contact-card.primary .card-channel {
+      color: #52525B;
+    }
+    .card-arrow {
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .card-value {
+      font-family: 'Red Hat Display', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+
+    /* Right Status Window */
+    .status-window {
+      background: #161618;
+      border: 1.5px solid #2A2A2E;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 32px 72px rgba(0, 0, 0, 0.65);
+    }
+    .win-bar {
+      height: 48px;
+      padding: 0 20px;
+      background: #1B1B1E;
+      border-bottom: 1px solid #2A2A2E;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .win-dots {
+      display: flex;
+      gap: 8px;
+    }
+    .win-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #3A3A40;
+    }
+    .win-url {
+      font-family: 'Reddit Mono', monospace;
+      font-size: 13px;
+      color: #8E8E96;
+    }
+    .win-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .progress-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+    .progress-title {
+      font-family: 'Red Hat Display', sans-serif;
+      font-weight: 800;
+      font-size: 18px;
+      color: #FFFFFF;
+    }
+    .progress-pct {
+      font-family: 'Reddit Mono', monospace;
+      font-size: 14px;
+      font-weight: 600;
+      color: #B4B4BA;
+    }
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: #0B0B0C;
+      border: 1px solid #2A2A2E;
+      overflow: hidden;
+    }
+    .progress-fill {
+      width: 78%;
+      height: 100%;
+      background: linear-gradient(90deg, #52525B 0%, #FFFFFF 100%);
+      border-radius: 999px;
+    }
+    .checklist {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .check-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: #0B0B0C;
+      border: 1px solid #2A2A2E;
+      font-size: 14px;
+    }
+    .check-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #FFFFFF;
+      font-weight: 500;
+    }
+    .check-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: #FFFFFF;
+      color: #0B0B0C;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Reddit Mono', monospace;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .check-icon.pending {
+      background: #161618;
+      color: #8E8E96;
+      border: 1px solid #3A3A40;
+    }
+    .check-state {
+      font-family: 'Reddit Mono', monospace;
+      font-size: 12px;
+      color: #8E8E96;
+    }
+
+    /* Footer */
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 24px;
+      border-top: 1px solid #2A2A2E;
+      font-family: 'Reddit Mono', monospace;
+      font-size: 13px;
+      color: #8E8E96;
+    }
+
+    @media (max-width: 980px) {
+      .page { padding: 20px 32px; }
+      .main { grid-template-columns: 1fr; gap: 32px; padding: 24px 0; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer { flex-direction: column; align-items: flex-start; gap: 8px; padding-top: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+
+  <svg class="giant-symbol" viewBox="0 0 200 180" fill="none">
+    <path d="M98 30 H44 L14 78 L44 126 H90 L114 90 H66 L54 72 H132" stroke="#18181B" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"></path>
+    <path d="M108 134 L168 46" stroke="#222226" stroke-width="24" stroke-linecap="square"></path>
+    <path d="M126 54 L174 126" stroke="#141417" stroke-width="24" stroke-linecap="square"></path>
+  </svg>
+
+  <div class="page">
+    <header class="header container">
+      <a class="brand" href="#">
+        <img class="brand-logo" src="data:image/png;base64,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" alt="Goarx">
+        <span class="brand-name">Goarx</span>
+      </a>
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span>SITE EM CONSTRUÇÃO</span>
+      </div>
+    </header>
+
+    <main class="main container">
+      <section>
+        <span class="kicker">GOARX.COM.BR // SOFTWARE SOB MEDIDA</span>
+        <h1>Nosso novo site está <strong>em construção.</strong></h1>
+        <p class="lead">
+          Estamos finalizando a nova casa digital da Goarx. Enquanto o site fica pronto, seguimos desenvolvendo sites, sistemas e aplicações web normalmente — qualquer coisa, é só entrar em contato.
+        </p>
+
+        <div class="contact-block">
+          <span class="contact-label">Fale com a gente agora</span>
+          <div class="contact-grid">
+            <a class="contact-card" href="https://instagram.com/goarxtech" target="_blank" rel="noopener">
+              <div class="card-top">
+                <span class="card-channel">Instagram</span>
+                <span class="card-arrow">↗</span>
+              </div>
+              <div class="card-value">@goarxtech</div>
+            </a>
+
+            <a class="contact-card" href="mailto:contato@goarx.com.br">
+              <div class="card-top">
+                <span class="card-channel">E-mail</span>
+                <span class="card-arrow">↗</span>
+              </div>
+              <div class="card-value">contato@goarx.com.br</div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <aside class="status-window">
+        <div class="win-bar">
+          <div class="win-dots"><span></span><span></span><span></span></div>
+          <span class="win-url">build // goarx.com.br</span>
+        </div>
+        <div class="win-body">
+          <div class="progress-header">
+            <span class="progress-title">Nova versão no ar em breve</span>
+            <span class="progress-pct">78%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill"></div>
+          </div>
+
+          <div class="checklist">
+            <div class="check-row">
+              <span class="check-left"><span class="check-icon">✓</span>Identidade e arquitetura</span>
+              <span class="check-state">PRONTO</span>
+            </div>
+            <div class="check-row">
+              <span class="check-left"><span class="check-icon">✓</span>Portfólio de cases reais</span>
+              <span class="check-state">PRONTO</span>
+            </div>
+            <div class="check-row">
+              <span class="check-left"><span class="check-icon pending">•</span>Publicação final</span>
+              <span class="check-state">EM ANDAMENTO</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer container">
+      <span>GOARX • SITES, SISTEMAS E APLICAÇÕES WEB</span>
+      <span>@goarxtech</span>
+    </footer>
+  </div>
+
+
+</body></html>
